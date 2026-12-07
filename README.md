@@ -3,16 +3,15 @@ PlayWrightJupiterTestPrashant
 
 #To execute code:**
 
-- To clone the code:
+#To clone the code:
 git clone "Repo URL"
 
-
-- First install the node packages using
+#First install the node packages using
 npm i 
 or 
 npm install
 
--To Execute Test:
+#To Execute Test:
 Navigate to the Package.JSON script section: (npm run scriptname)
 Example:
 npm run test [Execute all test - Headless mode]
