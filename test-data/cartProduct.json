@@ -1,0 +1,19 @@
+{
+    "products": [
+        {
+            "productName": "Stuffed Frog",
+            "quantity": 2,
+            "unitPrice": 10.99
+        },
+        {
+            "productName": "Fluffy Bunny",
+            "quantity": 5,
+            "unitPrice": 9.99
+        },
+        {
+            "productName": "Valentine Bear",
+            "quantity": 3,
+            "unitPrice": 14.99
+        }
+    ]
+}

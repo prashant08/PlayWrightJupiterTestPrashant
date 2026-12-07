@@ -155,3 +155,17 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+.DS_Store
+package-lock.json
+playwright-report/index.html
+playwright-report/data/2ac1c9a6acf8aa5d4dd59d09758aee2066cf98f6.png
+playwright-report/data/7ee3aaf24f1929efb79f30e0a6a597e67901578e.png
+
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/screenshot.png
+*/*.png
+/*.zip

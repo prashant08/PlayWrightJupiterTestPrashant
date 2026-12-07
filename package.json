@@ -1,0 +1,20 @@
+{
+  "name": "jupitertestprashant",
+  "version": "1.0.0",
+  "description": "jupiter Playwright test",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "testcase02Repeat": "npx playwright test tests/testCase02.spec.ts --repeat-each=5 --headed",
+    "generate-report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "Prashant Goel",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
