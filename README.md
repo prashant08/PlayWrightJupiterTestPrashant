@@ -17,3 +17,8 @@ Example:
 npm run test [Execute all test - Headless mode]
 npm run test:headed [Execute all with headed mode tests]
 npm run testcase02Repeat [ Execute 2nd Test 5 times ]
+
+#To generate report:
+npm run generate-report
+
+
