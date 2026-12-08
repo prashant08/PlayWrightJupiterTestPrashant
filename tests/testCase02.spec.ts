@@ -1,20 +1,17 @@
-import { test, expect } from '@playwright/test';
-import { HomePage } from '../pages/HomePage';
+import { test } from '../tests/base'
+import { expect } from '@playwright/test';
 import { captureScreenshotAndAttachedToReport } from '../utils/commonUtils';
 import contactFormData from '../test-data/contactFormData.json'
 
-let homePage: HomePage;
-
-test.beforeEach(async ({ page }) => {
-  homePage = new HomePage(page);
+test.beforeEach(async ({ homePage }) => {
   await homePage.navigateToHomePage();
 });
 
-test('TC02:Verify successful submission of the feedback on contact page', async ({ page }, testInfo) => {
+test('TC02:Verify successful submission of the feedback on contact page', async ({ homePage, page }, testInfo) => {
 
   // Click on Contact Menu link option
   const contactPage = await homePage.clickOnContactMenu();
-  homePage.waitForPageNavigation("**/#/contact");
+  await homePage.waitForPageNavigation("**/#/contact");
 
   // Validate the contact page
   await expect(page, "Page URL should match").toHaveURL("#/contact");

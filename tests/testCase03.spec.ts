@@ -1,17 +1,14 @@
-import { test, expect } from '@playwright/test';
-import { HomePage } from '../pages/HomePage';
+import { test } from '../tests/base'
+import { expect } from '@playwright/test';
 import { captureScreenshotAndAttachedToReport } from '../utils/commonUtils';
 import cartProductData from '../test-data/cartProduct.json';
 import { ProductItem } from '../types/ProductItem'
 
-let homePage: HomePage;
-
-test.beforeEach(async ({ page }) => {
-  homePage = new HomePage(page);
+test.beforeEach(async ({ homePage }) => {
   await homePage.navigateToHomePage();
 });
 
-test('TC03:Verify shopping cart subtotal, price and total amount', async ({ page }, testInfo) => {
+test('TC03:Verify shopping cart subtotal, price and total amount', async ({ homePage, page }, testInfo) => {
 
   // Click on Shop Menu link option
   const shopPage = await homePage.clickOnShopMenuLinkButton()
